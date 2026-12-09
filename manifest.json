@@ -1,0 +1,1063 @@
+{
+    "schemaVersion":  1,
+    "product":  "opencode-portable-backup",
+    "createdAt":  "2026-12-08T20:02:47.8624391-08:00",
+    "sourceMachine":  "MR-YUSUF-I_M-PC / Admin",
+    "sourceHome":  "C:\\Users\\Admin",
+    "opencodeVersion":  "opencode v2.4.6",
+    "npmGlobal":  {
+                      "opencode-ai":  "1.19.6",
+                      "@colbymchenry/codegraph":  "1.6.4",
+                      "rea-agents":  "6.7.0",
+                      "ui-ux-pro-max-cli":  "2.15.0"
+                  },
+    "skills":  [
+                   "banner-design",
+                   "brand",
+                   "design",
+                   "design-system",
+                   "slides",
+                   "ui-styling",
+                   "ui-ux-pro-max",
+                   "(agents) reverse-engineer-anything"
+               ],
+    "includesSessions":  false,
+    "excluded":  [
+                     "auth.json",
+                     "mcp-auth.json",
+                     "tokens/secrets",
+                     "cache",
+                     "log",
+                     "snapshot",
+                     "tool-output"
+                 ],
+    "fileCount":  205,
+    "totalBytes":  4500263,
+    "files":  [
+                  {
+                      "path":  "editorconfig",
+                      "size":  6249,
+                      "sha256":  "E925C82852CD1805807902904CD5518C691ED733BE02B4101AB396969EBBDE50"
+                  },
+                  {
+                      "path":  "agents/skills/reverse-engineer-anything/SKILL.md",
+                      "size":  23523,
+                      "sha256":  "FBCD39D6ABE803CF7AA49C1880815BC8E22BA2AF87A23681944F687BB7629EB1"
+                  },
+                  {
+                      "path":  "agents/skills/reverse-engineer-anything/references/android-applications.md",
+                      "size":  2125,
+                      "sha256":  "67A9237D76A5B736640C6404F5E1FE01D83369848142FEB7E11D78F4A5E62732"
+                  },
+                  {
+                      "path":  "agents/skills/reverse-engineer-anything/references/connection-and-recovery.md",
+                      "size":  8823,
+                      "sha256":  "A33760C84AE100F6FFD27D666E515956C5014AC33A6EE2414807833AE666A2B1"
+                  },
+                  {
+                      "path":  "agents/skills/reverse-engineer-anything/references/evidence-workflows.md",
+                      "size":  4363,
+                      "sha256":  "2BDEE98A843D018CF850C706111BB74C459BA8640DA00799E9208122E4D5AB80"
+                  },
+                  {
+                      "path":  "agents/skills/reverse-engineer-anything/references/javascript-applications.md",
+                      "size":  11962,
+                      "sha256":  "AAA78502A3E95268F6269E75F373908045291FEDF6DDD106001555ED06BB2BF6"
+                  },
+                  {
+                      "path":  "agents/skills/reverse-engineer-anything/references/native-and-artifacts.md",
+                      "size":  18911,
+                      "sha256":  "18B8828AEC6476BE03CA92BDB9506C47CC9EF8C1415C37D33E4AF2F8C55CF8F9"
+                  },
+                  {
+                      "path":  "agents/skills/reverse-engineer-anything/references/runtime-observation.md",
+                      "size":  4798,
+                      "sha256":  "FEA85E2005A8FD1C86A946EEEDE24C20E57592A1DEB36576B45216E9854803C8"
+                  },
+                  {
+                      "path":  "config/.gitignore",
+                      "size":  63,
+                      "sha256":  "663A068E76D264D0BC6740F5450B6C4193C7B41ECF5E0DC222485B8A17404D95"
+                  },
+                  {
+                      "path":  "config/AGENTS.md",
+                      "size":  4949,
+                      "sha256":  "C9469CAEF22E4FCFC6CF8D2B46CDCF03213ABEDC09B08445BEA0BE49C12A5246"
+                  },
+                  {
+                      "path":  "config/cli.json",
+                      "size":  502,
+                      "sha256":  "604B3771BCE82CE60A7A882F865B4EC9E061D4DF547611148D8B1067EC8E461B"
+                  },
+                  {
+                      "path":  "config/opencode.jsonc",
+                      "size":  94052,
+                      "sha256":  "4BCE831046E1FAB4E525D623532A93EA5BE1F4DD07F4E92CD430213B737296BD"
+                  },
+                  {
+                      "path":  "config/package-lock.json",
+                      "size":  14627,
+                      "sha256":  "BCB3DC73F94686B668EB26F5F88445797474FB872E817CB87B0A85D4CD91DB31"
+                  },
+                  {
+                      "path":  "config/package.json",
+                      "size":  64,
+                      "sha256":  "B5299B5EB25884E8E7F170ACC49FDC289601A42D4BC1B82A2C346174E09866A1"
+                  },
+                  {
+                      "path":  "config/tui.json",
+                      "size":  48,
+                      "sha256":  "6C10EA89AA68B58889724B72D384E9A430F8EFD99EE85212EA83D85B8AD6D912"
+                  },
+                  {
+                      "path":  "config/agent/code-reviewer.md",
+                      "size":  984,
+                      "sha256":  "E75A69AE79E494BD539A860163A622EF53505724DF6E94BE6AB4A8E7AB014137"
+                  },
+                  {
+                      "path":  "config/command/review.md",
+                      "size":  462,
+                      "sha256":  "D2DEB5ECED431AF24FDF156C723F02EFFA29636A6E09403E6EEAB77208254138"
+                  },
+                  {
+                      "path":  "config/plugins/agent-tree/package.json",
+                      "size":  173,
+                      "sha256":  "E26EE25DD7D626212F80FF57C3F786B2012797B23470722F6B1CD4C108E23D76"
+                  },
+                  {
+                      "path":  "config/plugins/agent-tree/server.ts",
+                      "size":  99,
+                      "sha256":  "4E0FCDE766A8F5CDA8CF76CDBF6D7CD8E61F29549FCBDB906A48D58022A92250"
+                  },
+                  {
+                      "path":  "config/plugins/agent-tree/tui.tsx",
+                      "size":  4134,
+                      "sha256":  "F7AD95528DC74DCDF7983DFBC2FC4743620F9CFCBA358EF623CE7A6B1A036F51"
+                  },
+                  {
+                      "path":  "config/plugins/analyzers/analyzers.props",
+                      "size":  806,
+                      "sha256":  "E7799C91D6290E33DA7B08DBAFA07025D2646575B0F1ADBC0160FC5C4DB1AE5D"
+                  },
+                  {
+                      "path":  "config/plugins/analyzers/package.json",
+                      "size":  172,
+                      "sha256":  "66BFF2677A58D407E17A19F8B3F7D58272F08E69A5C10E2C80A10CB0AD49804C"
+                  },
+                  {
+                      "path":  "config/plugins/analyzers/server.ts",
+                      "size":  6769,
+                      "sha256":  "9C44ABB44F36FC8E1ECF466443527B6402908CF9F095AAE886BB805D1A0BC92C"
+                  },
+                  {
+                      "path":  "config/plugins/analyzers/tui.tsx",
+                      "size":  1049,
+                      "sha256":  "D1215DE70EE5DFD209EFB4B4A0D72E0F2BC45F69A6C7B5EE3ED7004BB66311BC"
+                  },
+                  {
+                      "path":  "config/plugins/event-graph/package.json",
+                      "size":  174,
+                      "sha256":  "AC76E8BFE6B634A6A0FA1BE50956A8DD7D938877E33F2A5222612C1674B656FC"
+                  },
+                  {
+                      "path":  "config/plugins/event-graph/server.ts",
+                      "size":  100,
+                      "sha256":  "86E7CC3B828EB6E964726112B9BE8407DB1349E4400BEF7266857C86D8269239"
+                  },
+                  {
+                      "path":  "config/plugins/event-graph/tui.tsx",
+                      "size":  10634,
+                      "sha256":  "06CD0676A4A71C9B69A2E4FC4B9DD39C8AE3DEA7688B44DF2A17E081D77D1A91"
+                  },
+                  {
+                      "path":  "config/skill/code-quality/SKILL.md",
+                      "size":  5009,
+                      "sha256":  "E26D7013045D343568C5C05A2384159598B47BCB96FC161E2A31690C484B2E01"
+                  },
+                  {
+                      "path":  "config/themes/hacker.json",
+                      "size":  5931,
+                      "sha256":  "98DE09442F273087B1C5F896DCB31AFCB64125D69A284EA11AD424546D4BCFCC"
+                  },
+                  {
+                      "path":  "opencode/package-lock.json",
+                      "size":  14628,
+                      "sha256":  "B4FC0152FDDB9CE15A8CD2D9E4B446449C870696E5CE5D2CA887FDD27969B205"
+                  },
+                  {
+                      "path":  "opencode/package.json",
+                      "size":  64,
+                      "sha256":  "B5299B5EB25884E8E7F170ACC49FDC289601A42D4BC1B82A2C346174E09866A1"
+                  },
+                  {
+                      "path":  "opencode/skills/banner-design/SKILL.md",
+                      "size":  8326,
+                      "sha256":  "913D9C4B2A3B405D638D50131E0DD3FE2787C839423D79287B7858AC29255ACC"
+                  },
+                  {
+                      "path":  "opencode/skills/banner-design/references/banner-sizes-and-styles.md",
+                      "size":  4993,
+                      "sha256":  "C8906FB1073A576EE8C680D9BC8586249CBC4ED36690DA960D65A1C9C37143B7"
+                  },
+                  {
+                      "path":  "opencode/skills/brand/SKILL.md",
+                      "size":  2939,
+                      "sha256":  "6A450EE1A83A403D47CEC2EDE9030FEB60A67A81FC425D2406E975339313BD44"
+                  },
+                  {
+                      "path":  "opencode/skills/brand/references/approval-checklist.md",
+                      "size":  4245,
+                      "sha256":  "4BF8549687F53A7B9684005B4B87DE93C26F018E00609B4C506A5812ABD13D20"
+                  },
+                  {
+                      "path":  "opencode/skills/brand/references/asset-organization.md",
+                      "size":  5110,
+                      "sha256":  "DE98123417E9C5A1CC71A78131BBA979C4C8ED2E5289E6C7A7F166576E488101"
+                  },
+                  {
+                      "path":  "opencode/skills/brand/references/brand-guideline-template.md",
+                      "size":  3572,
+                      "sha256":  "392DB8CF10FEF492221C15A86E68590074BF5716DE1F2982F41C01FBE30567CC"
+                  },
+                  {
+                      "path":  "opencode/skills/brand/references/color-palette-management.md",
+                      "size":  4254,
+                      "sha256":  "C429298FFE3955EDB8B22C9F51426FEF75E83D02848CD4300E89C0D3FC34B44A"
+                  },
+                  {
+                      "path":  "opencode/skills/brand/references/consistency-checklist.md",
+                      "size":  1926,
+                      "sha256":  "56D8B2D4852CDA11E600ADEC4B9DD68FC89A1B8265382359953BEC5C5E5E2C36"
+                  },
+                  {
+                      "path":  "opencode/skills/brand/references/logo-usage-rules.md",
+                      "size":  5464,
+                      "sha256":  "044C5DDF30CFE0EEA047451CFCE6EA654939198FFDD8968A19161C97066A5A26"
+                  },
+                  {
+                      "path":  "opencode/skills/brand/references/messaging-framework.md",
+                      "size":  1763,
+                      "sha256":  "24B2500A72867B55DD10F4BF359178B0EB347FDDD852659CE47B69D9F597D4E6"
+                  },
+                  {
+                      "path":  "opencode/skills/brand/references/typography-specifications.md",
+                      "size":  5042,
+                      "sha256":  "921C3D9E6DDFDE2677B9A3E32EEE94C7922F54F22C1F380C5ED2EB25A7D5BFA9"
+                  },
+                  {
+                      "path":  "opencode/skills/brand/references/update.md",
+                      "size":  3365,
+                      "sha256":  "537CB55EBE260E1DE127BD6288B19D8D7B15B6C893545442A58B739CBD342B37"
+                  },
+                  {
+                      "path":  "opencode/skills/brand/references/visual-identity.md",
+                      "size":  1884,
+                      "sha256":  "63F0CFC5D95403D8E12ACA4D839CC28471515574D9A431334BFBB96C15407C31"
+                  },
+                  {
+                      "path":  "opencode/skills/brand/references/voice-framework.md",
+                      "size":  1997,
+                      "sha256":  "08C15AC79F81CD964C5EFBE593131B61A093C7E1B060D5DD28B17F3CC5B331FB"
+                  },
+                  {
+                      "path":  "opencode/skills/brand/scripts/extract-colors.cjs",
+                      "size":  9328,
+                      "sha256":  "36D21F3905E5762CFC8054B3F3B7276F6BC656884FE57C6BFA539526044778ED"
+                  },
+                  {
+                      "path":  "opencode/skills/brand/scripts/inject-brand-context.cjs",
+                      "size":  9677,
+                      "sha256":  "5B98ABDEB5C636F247102CD235F1D3421DB7A4DE53FD853360FEAA0C471B5C96"
+                  },
+                  {
+                      "path":  "opencode/skills/brand/scripts/sync-brand-to-tokens.cjs",
+                      "size":  9545,
+                      "sha256":  "390A760570FDBA6D6ECFDFD8907FC802B64659B6178F8920349B0C6A2C822106"
+                  },
+                  {
+                      "path":  "opencode/skills/brand/scripts/validate-asset.cjs",
+                      "size":  10173,
+                      "sha256":  "4546C9109FB0F4F767426508CB29E60D02B301F8897CF16D8E378B7CE9D997FC"
+                  },
+                  {
+                      "path":  "opencode/skills/brand/scripts/tests/test_sync_brand_to_tokens.py",
+                      "size":  1970,
+                      "sha256":  "0ACE0CF7C6A8C12C0B9154F317E847B1084EB00B065B6F22431E37B7C7E948D6"
+                  },
+                  {
+                      "path":  "opencode/skills/brand/templates/brand-guidelines-starter.md",
+                      "size":  6638,
+                      "sha256":  "D157A57B15F0B458C79636D11DE42F3C89F03D8C0BBEA1BDD3CF1C3542B2140D"
+                  },
+                  {
+                      "path":  "opencode/skills/design/SKILL.md",
+                      "size":  12322,
+                      "sha256":  "413F4AB913D07F7FD92ACBADC25D71AAD63443BE0C40D11234944AEA688603B6"
+                  },
+                  {
+                      "path":  "opencode/skills/design/data/cip/deliverables.csv",
+                      "size":  13385,
+                      "sha256":  "229912F35C2F5A790508DDD62270CC7A92A84694027025EA5A30F1FB5BA84B70"
+                  },
+                  {
+                      "path":  "opencode/skills/design/data/cip/industries.csv",
+                      "size":  4935,
+                      "sha256":  "729B1DEA6D6F39B0BC22A1E659584E7CA5CEAD75841146D599C9F8DC00D4DA46"
+                  },
+                  {
+                      "path":  "opencode/skills/design/data/cip/mockup-contexts.csv",
+                      "size":  5205,
+                      "sha256":  "15D61CEF16E6746D5AA665976F4DE8074FEDB64BFC5C7313A40EEC1112A1D499"
+                  },
+                  {
+                      "path":  "opencode/skills/design/data/cip/styles.csv",
+                      "size":  5967,
+                      "sha256":  "4E7F9E209BC90B60DF62FD9843A1A73B365E54161DBD820B82817A8E512AF4C4"
+                  },
+                  {
+                      "path":  "opencode/skills/design/data/icon/styles.csv",
+                      "size":  2250,
+                      "sha256":  "A4AA7D326FFE1E50961EB70E25A6351F45C0247CD245461FA1A27CDC72F903B4"
+                  },
+                  {
+                      "path":  "opencode/skills/design/data/logo/colors.csv",
+                      "size":  10674,
+                      "sha256":  "D60218F0705BB0F0B892A10468A5C8D9A44EEF3D0262EF8DF8970BA3FBAB567A"
+                  },
+                  {
+                      "path":  "opencode/skills/design/data/logo/industries.csv",
+                      "size":  13274,
+                      "sha256":  "E58DDA4B9D28851F70914F82C1D2A2CFF626A991CA41076F64122F33CC8A6525"
+                  },
+                  {
+                      "path":  "opencode/skills/design/data/logo/styles.csv",
+                      "size":  13678,
+                      "sha256":  "EA08BDFB7AA557F08D1B6299222423F948700F8E4029321ACB58C8F83197BDF2"
+                  },
+                  {
+                      "path":  "opencode/skills/design/references/banner-sizes-and-styles.md",
+                      "size":  4993,
+                      "sha256":  "C8906FB1073A576EE8C680D9BC8586249CBC4ED36690DA960D65A1C9C37143B7"
+                  },
+                  {
+                      "path":  "opencode/skills/design/references/cip-deliverable-guide.md",
+                      "size":  1735,
+                      "sha256":  "1424E120B967288E2334F24FCFA5CDC7F238420326A7444F4C5597EFECFABC41"
+                  },
+                  {
+                      "path":  "opencode/skills/design/references/cip-design.md",
+                      "size":  4589,
+                      "sha256":  "47A3B2E445BC07185EDD0CD24BA8A417229BAF86717DCDFF7C4E403ADBCEB3F1"
+                  },
+                  {
+                      "path":  "opencode/skills/design/references/cip-prompt-engineering.md",
+                      "size":  2493,
+                      "sha256":  "4BF3A0C858F38C230E43E872857B72D9EB692E066E8DE5920DA75AAC733E753C"
+                  },
+                  {
+                      "path":  "opencode/skills/design/references/cip-style-guide.md",
+                      "size":  2357,
+                      "sha256":  "F3E15408CD981E93804440C1159C12E02D001BC37A3945F455B3FC13729ED4E1"
+                  },
+                  {
+                      "path":  "opencode/skills/design/references/design-routing.md",
+                      "size":  5826,
+                      "sha256":  "32914A913F4F20D4CB1E497E5A87CFC04B71AF4E6D75DB72ECF50E4F060201C8"
+                  },
+                  {
+                      "path":  "opencode/skills/design/references/icon-design.md",
+                      "size":  4343,
+                      "sha256":  "39281931D070918B4E51ECD71054DA99493CABE06A07DFA8F1F682E48637C83F"
+                  },
+                  {
+                      "path":  "opencode/skills/design/references/logo-color-psychology.md",
+                      "size":  3341,
+                      "sha256":  "3FD0E93E24C3B2EA7F3BE778E8F2D03B1C62C7C6EAB3ADE478C8FCA332BFF287"
+                  },
+                  {
+                      "path":  "opencode/skills/design/references/logo-design.md",
+                      "size":  3163,
+                      "sha256":  "2E845FE165C845FD9582C1D74204FA31DE607380982A6EA0B5F8DB4E293AFA3A"
+                  },
+                  {
+                      "path":  "opencode/skills/design/references/logo-prompt-engineering.md",
+                      "size":  4314,
+                      "sha256":  "E50F55BF323263EB27B4CD4C5172383A787FB894581D5D2BEFB3F6E0180B253E"
+                  },
+                  {
+                      "path":  "opencode/skills/design/references/logo-style-guide.md",
+                      "size":  3435,
+                      "sha256":  "611BAA841EEDAB101F45C113C6BFBD4D7E16E859C9D6EBD2CF941827A6E8DD15"
+                  },
+                  {
+                      "path":  "opencode/skills/design/references/slides-copywriting-formulas.md",
+                      "size":  2604,
+                      "sha256":  "03733D5916AB771834745550045B736DEEB94A08226F2B200F7953009C35B219"
+                  },
+                  {
+                      "path":  "opencode/skills/design/references/slides-create.md",
+                      "size":  153,
+                      "sha256":  "792D647A5D4F87D765CF417F7AC54DD0B2FC4D229CC23EA9DF56282D4C1EE086"
+                  },
+                  {
+                      "path":  "opencode/skills/design/references/slides-html-template.md",
+                      "size":  9004,
+                      "sha256":  "FD5B051A37365FC6059C75BB388EC6F64DAF1BD9AE938B287B6D762DC83C0C35"
+                  },
+                  {
+                      "path":  "opencode/skills/design/references/slides-layout-patterns.md",
+                      "size":  3691,
+                      "sha256":  "0A967CA3BD829D3234E6F1802BADE6C76447FABBADDBC8117C41ADBAE7DFB6DF"
+                  },
+                  {
+                      "path":  "opencode/skills/design/references/slides-strategies.md",
+                      "size":  2715,
+                      "sha256":  "27EE3E53FFA0EA679EC83EBEACB0BCFBCE498DF57277E99F574B9C139DC44286"
+                  },
+                  {
+                      "path":  "opencode/skills/design/references/slides.md",
+                      "size":  1742,
+                      "sha256":  "5630D5DAEC947FF58AB1AC97C7A1EE77A21CF6F5DCE5155535B65D291691979F"
+                  },
+                  {
+                      "path":  "opencode/skills/design/references/social-photos-design.md",
+                      "size":  11251,
+                      "sha256":  "2544C143FF3A4471A775E2271797A3871480F94DE91B267178DA92E8952192A0"
+                  },
+                  {
+                      "path":  "opencode/skills/design/scripts/cip/core.py",
+                      "size":  8062,
+                      "sha256":  "78A78A51F12D2382B2854414DF395DC62B68532626EF724DDD5DE713507911E4"
+                  },
+                  {
+                      "path":  "opencode/skills/design/scripts/cip/generate.py",
+                      "size":  19430,
+                      "sha256":  "2745040C9B534CF4113D2F7F4D7A52BC96A9FBFA12204C4F8460BE4E15449069"
+                  },
+                  {
+                      "path":  "opencode/skills/design/scripts/cip/render-html.py",
+                      "size":  13941,
+                      "sha256":  "A49A89A017EA4A2C492438055F05DFBA3DFB4F91563F5F913359939BEEAECCAB"
+                  },
+                  {
+                      "path":  "opencode/skills/design/scripts/cip/search.py",
+                      "size":  4524,
+                      "sha256":  "6619FBBE71983003A858C5EB79BC59C607B342610A1178B6976C687C2932161B"
+                  },
+                  {
+                      "path":  "opencode/skills/design/scripts/icon/generate.py",
+                      "size":  17151,
+                      "sha256":  "1A6BE99DC233F6D9F8B558C26148203418BE5B47C677CD83E48E41E78E38780C"
+                  },
+                  {
+                      "path":  "opencode/skills/design/scripts/logo/core.py",
+                      "size":  6023,
+                      "sha256":  "4F8B36FFE538E5995D0E0B740053A0899A1ADF445FFDF484BD47F94E71ADE8D0"
+                  },
+                  {
+                      "path":  "opencode/skills/design/scripts/logo/generate.py",
+                      "size":  14630,
+                      "sha256":  "6E4358F21CD85FEC51C8D01B03E3696D6DB180815309D7E10A19C623D4D4462C"
+                  },
+                  {
+                      "path":  "opencode/skills/design/scripts/logo/search.py",
+                      "size":  4745,
+                      "sha256":  "693B3A1824831F120D4C60ED72477847604DA1F6B654343381F8E9D3800A28F2"
+                  },
+                  {
+                      "path":  "opencode/skills/design-system/SKILL.md",
+                      "size":  6875,
+                      "sha256":  "655468BB723A6BC9D17FCB09A6A005E10E313D63B879F4D74FB2ABDC3041AE3F"
+                  },
+                  {
+                      "path":  "opencode/skills/design-system/data/slide-backgrounds.csv",
+                      "size":  1038,
+                      "sha256":  "D1BB701B87BEF493D72974D6FAC1087C8BA4E2DF14185FE3E0C36A13FE35F3D1"
+                  },
+                  {
+                      "path":  "opencode/skills/design-system/data/slide-charts.csv",
+                      "size":  8631,
+                      "sha256":  "12EF876CD76E67A6553444BFA2EBF1D5D4D6216289D34DB052A6E87421135033"
+                  },
+                  {
+                      "path":  "opencode/skills/design-system/data/slide-color-logic.csv",
+                      "size":  877,
+                      "sha256":  "EA68C737075F1615B2A7E461E2878C06BFE8F803DCABFBCC2977FFE5F9EC9DED"
+                  },
+                  {
+                      "path":  "opencode/skills/design-system/data/slide-copy.csv",
+                      "size":  6427,
+                      "sha256":  "43152937A0E598B3FBFDD418684311C105D44E3C5B333703DDB0B8CB28E40658"
+                  },
+                  {
+                      "path":  "opencode/skills/design-system/data/slide-layout-logic.csv",
+                      "size":  981,
+                      "sha256":  "26B5B75782D5ABA89836C0479ACD3111CC69B67853DB9C2259B30AC1E966BC62"
+                  },
+                  {
+                      "path":  "opencode/skills/design-system/data/slide-layouts.csv",
+                      "size":  8760,
+                      "sha256":  "95D558C1B7D2552D7A75402DC68FACBD16125E574985851DB5729D1145E14896"
+                  },
+                  {
+                      "path":  "opencode/skills/design-system/data/slide-strategies.csv",
+                      "size":  8232,
+                      "sha256":  "F656BE0AB0B3A85FA7FC74202E9701A7236220412D67D5F63EB6DBB100BB2639"
+                  },
+                  {
+                      "path":  "opencode/skills/design-system/data/slide-typography.csv",
+                      "size":  735,
+                      "sha256":  "B96CD11DD4FF1DEA8A9454B0B9E898E7F82F9243182F8F237AF1F2C9B8824CE5"
+                  },
+                  {
+                      "path":  "opencode/skills/design-system/references/component-specs.md",
+                      "size":  6914,
+                      "sha256":  "B265D979A741DD748D4E595E6898AE430FAEEF4F6D13D7A634FA6241B91D2DA4"
+                  },
+                  {
+                      "path":  "opencode/skills/design-system/references/component-tokens.md",
+                      "size":  4986,
+                      "sha256":  "E27F8F5999BADEE425C98235EABBD2CB3EBE2A1A364766D5C7A6B3134CEAAEC8"
+                  },
+                  {
+                      "path":  "opencode/skills/design-system/references/primitive-tokens.md",
+                      "size":  4562,
+                      "sha256":  "91E6CAA12646C08C8AADF8E09399AED65760A25C8D80595936D81A9131118FC3"
+                  },
+                  {
+                      "path":  "opencode/skills/design-system/references/semantic-tokens.md",
+                      "size":  4245,
+                      "sha256":  "97E16D8061BBC22E82B51966A7015E3FC990932902E4647843506669A1CDEBCC"
+                  },
+                  {
+                      "path":  "opencode/skills/design-system/references/states-and-variants.md",
+                      "size":  4771,
+                      "sha256":  "8DACB95D57D4BB37D8A99CC55515FF26DA272056F837D29ABC74AEDCAA3BA104"
+                  },
+                  {
+                      "path":  "opencode/skills/design-system/references/tailwind-integration.md",
+                      "size":  5633,
+                      "sha256":  "6D01092DB1479DBD2060567B4232BB2B4BC16E89730AB07E1F87A3E7F5C406B9"
+                  },
+                  {
+                      "path":  "opencode/skills/design-system/references/token-architecture.md",
+                      "size":  5365,
+                      "sha256":  "925F4049C4C4313D9FD5DF98CDFD52004112ACA49FBA1664AD85E76BC9DCE4D3"
+                  },
+                  {
+                      "path":  "opencode/skills/design-system/scripts/embed-tokens.cjs",
+                      "size":  2558,
+                      "sha256":  "23A9CE214E3C0D2FB4C5442B3BF1222C66721F7988A181AB29DCB549A5E5F511"
+                  },
+                  {
+                      "path":  "opencode/skills/design-system/scripts/fetch-background.py",
+                      "size":  12287,
+                      "sha256":  "CECEDAD0A9054E6E65F31AB7BA7D07EB6AF2179E237C5632BC962DAD69FD6D66"
+                  },
+                  {
+                      "path":  "opencode/skills/design-system/scripts/generate-slide.py",
+                      "size":  28595,
+                      "sha256":  "0463C98EFEA54870816925015FE5819E42A29AABA57408C2C38BACB33E2605B9"
+                  },
+                  {
+                      "path":  "opencode/skills/design-system/scripts/generate-tokens.cjs",
+                      "size":  4968,
+                      "sha256":  "AAC8A0F4EC4DCCF0D371F9EE5A9111E44977BB0CAD7E40A3754ABA5571AA1231"
+                  },
+                  {
+                      "path":  "opencode/skills/design-system/scripts/html-token-validator.py",
+                      "size":  11894,
+                      "sha256":  "9556A65E7AACDA23388478294EE9A5CB84B315D964FBBF754AA0DCDBCFEE58E6"
+                  },
+                  {
+                      "path":  "opencode/skills/design-system/scripts/search-slides.py",
+                      "size":  9210,
+                      "sha256":  "FDED9548BC1BBE1303DA67FABE34006C6A7C57934C9D171EA3DC3EB5F6EEE010"
+                  },
+                  {
+                      "path":  "opencode/skills/design-system/scripts/slide-token-validator.py",
+                      "size":  973,
+                      "sha256":  "66DA5DA5E8E659D405A89B342E13DD1E469E79726C46002D9D2368C3C7AAF945"
+                  },
+                  {
+                      "path":  "opencode/skills/design-system/scripts/slide_search_core.py",
+                      "size":  14756,
+                      "sha256":  "2464050AE338EB50728086046B644845FA7AE943F32EFEAD3908FDBE1473EDBE"
+                  },
+                  {
+                      "path":  "opencode/skills/design-system/scripts/validate-tokens.cjs",
+                      "size":  5942,
+                      "sha256":  "65F03A29290B9029D8CC27537701F226DE7BCFFC303B3BC361648FADFA09B77D"
+                  },
+                  {
+                      "path":  "opencode/skills/design-system/scripts/tests/test_validate_tokens.py",
+                      "size":  1619,
+                      "sha256":  "A32F34A9E89542A341B6FF3EE4392494B48DEA622B22B99652D3CF0C1A1EE966"
+                  },
+                  {
+                      "path":  "opencode/skills/design-system/templates/design-tokens-starter.json",
+                      "size":  7184,
+                      "sha256":  "5444F477B06BAB9C72E2CC289D4A9104EFEF653391C9639972BCB712D5F2D81E"
+                  },
+                  {
+                      "path":  "opencode/skills/slides/SKILL.md",
+                      "size":  1137,
+                      "sha256":  "2B90BDAF63F231919A01F4962F374ECD84AF101A7E7545F8D9C68E049025ACCB"
+                  },
+                  {
+                      "path":  "opencode/skills/slides/references/copywriting-formulas.md",
+                      "size":  2604,
+                      "sha256":  "03733D5916AB771834745550045B736DEEB94A08226F2B200F7953009C35B219"
+                  },
+                  {
+                      "path":  "opencode/skills/slides/references/create.md",
+                      "size":  153,
+                      "sha256":  "792D647A5D4F87D765CF417F7AC54DD0B2FC4D229CC23EA9DF56282D4C1EE086"
+                  },
+                  {
+                      "path":  "opencode/skills/slides/references/html-template.md",
+                      "size":  9004,
+                      "sha256":  "FD5B051A37365FC6059C75BB388EC6F64DAF1BD9AE938B287B6D762DC83C0C35"
+                  },
+                  {
+                      "path":  "opencode/skills/slides/references/layout-patterns.md",
+                      "size":  3691,
+                      "sha256":  "0A967CA3BD829D3234E6F1802BADE6C76447FABBADDBC8117C41ADBAE7DFB6DF"
+                  },
+                  {
+                      "path":  "opencode/skills/slides/references/slide-strategies.md",
+                      "size":  2715,
+                      "sha256":  "27EE3E53FFA0EA679EC83EBEACB0BCFBCE498DF57277E99F574B9C139DC44286"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-styling/LICENSE.txt",
+                      "size":  11357,
+                      "sha256":  "58D1E17FFE5109A7AE296CAAFCADFDBE6A7D176F0BC4AB01E12A689B0499D8BD"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-styling/SKILL.md",
+                      "size":  10045,
+                      "sha256":  "F8B6C3832D2AF51F67B3932E3C4A79BCD8A8596CC61CE1547A686FC951E5C62D"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-styling/references/canvas-design-system.md",
+                      "size":  7888,
+                      "sha256":  "F5DE85FF39D9F3A8275C4164B921BA72D5E1D34B8D7A9243D9EE34B3870A4F5F"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-styling/references/shadcn-accessibility.md",
+                      "size":  9976,
+                      "sha256":  "A22CD4CCF82B635B2B2C4F12416A0C4F7EDCD825D219D6089450FA797A0D9511"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-styling/references/shadcn-components.md",
+                      "size":  11155,
+                      "sha256":  "79C4F91CBF68993A43FA3A95889C35DB73DE45BDD3DFD83A6830863C01AA598A"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-styling/references/shadcn-theming.md",
+                      "size":  8672,
+                      "sha256":  "D17D641474221123FF0E0288043CA2F2DAB3AC96908A19EED28D82F9E58865ED"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-styling/references/tailwind-customization.md",
+                      "size":  10171,
+                      "sha256":  "4C5ADEED6263A274F74F6EB2C816CA420FD6EF4F35683582988BACD404799AFE"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-styling/references/tailwind-responsive.md",
+                      "size":  8270,
+                      "sha256":  "8D00AE620DF26DAEA4623C7BF996D6E612E09D359305FCFA2B40CAB757ED840C"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-styling/references/tailwind-utilities.md",
+                      "size":  9980,
+                      "sha256":  "ABA1C40EF84F43BEEA142AE310371E332541F39D973DF90A71F1854823EFFDA1"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-styling/scripts/requirements.txt",
+                      "size":  444,
+                      "sha256":  "09402D2D274248E18BB5FD0A0267FD7CBF99B7A2440E73E87F054AA8F259F9DA"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-styling/scripts/shadcn_add.py",
+                      "size":  8799,
+                      "sha256":  "0C11D28CE9F12217DF2C3306F24AE1F73527D5116DB63707AB55CBE1A8BCF28C"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-styling/scripts/tailwind_config_gen.py",
+                      "size":  14418,
+                      "sha256":  "2E264EC871499681AECD6111F60743FBA31B5CEB7E9CCB2B71B7346039285F89"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-styling/scripts/tests/coverage-ui.json",
+                      "size":  35121,
+                      "sha256":  "33BDC1F5998DB9A38CAC8E6128A82711F8F8B65FBB3DCB0C1680AE260441CBCE"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-styling/scripts/tests/requirements.txt",
+                      "size":  52,
+                      "sha256":  "80846C98EE02A7E9651EC4EEE6709F840B785646B469AAD5284AB7AB9B344F17"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-styling/scripts/tests/test_shadcn_add.py",
+                      "size":  9919,
+                      "sha256":  "35F60AC5D74C4A7F950854A0337883C3E8DD812C58FCF6C5153876E43A6EFFA2"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-styling/scripts/tests/test_tailwind_config_gen.py",
+                      "size":  14658,
+                      "sha256":  "4EFA59FDBE318D55E6A452D85401DB5D1AA4504F93739878BB40D8BB504AF585"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/SKILL.md",
+                      "size":  28066,
+                      "sha256":  "FFF1D6FFD0C5E2E121F83E4C5BDBF52F25695A4DE37D445A7B2F3AFA1DE362D9"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/app-interface.csv",
+                      "size":  11046,
+                      "sha256":  "331E7CF2C0B222D80C566C5F255C63CB339F65BFD02E471A720F28E4864A9F08"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/catalog-summary.json",
+                      "size":  2392,
+                      "sha256":  "65FE0B64480A8A827738297D0A64CA55C627D4AFCB774FE4555C59CEA8DD6905"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/charts.csv",
+                      "size":  23365,
+                      "sha256":  "4115CF1120680F2CEDEF0676CB648F30C7EF4699E2A947535D4113E71ED3B12A"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/colors.csv",
+                      "size":  37940,
+                      "sha256":  "8162429222BCE22DF62B564085946A30D07CC9722C58D0A3A494BD0D1D00841C"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/data-provenance.json",
+                      "size":  36686,
+                      "sha256":  "E82FB33ED49375A300E93D9C11CCD1C1493C999E84EE7EE295E527634786E2E0"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/google-font-licenses.json",
+                      "size":  433127,
+                      "sha256":  "35688523F2955795CAA1A47C53B83099E60C1708461476F9CC3A050CF3B0148A"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/google-fonts.csv",
+                      "size":  747241,
+                      "sha256":  "1C8C3B2EA1FAF6A1012DA463756DEF8B3889DB33F2226F0343BB4DAA80307D03"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/icons.csv",
+                      "size":  57945,
+                      "sha256":  "50816C6012030178195A16EE481EBF58B47BD985D70E8EC58886CC83F6EDDAFC"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/landing.csv",
+                      "size":  25449,
+                      "sha256":  "9A2EDD3BB676C2A58F00ADE7A062E285222D4297BFD847C8D5B056F0DBBF52D0"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/motion.csv",
+                      "size":  14679,
+                      "sha256":  "381AFFE8DF8EA1F66FBBDA2598827F9F54299107BBE6A1B4E9B68F6B62091CEB"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/phosphor-icons-upstream.json",
+                      "size":  823933,
+                      "sha256":  "2399325233B277B5C97A80E6A5E8941154F5D057BEEE4E7613DB87C87D700236"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/products.csv",
+                      "size":  75623,
+                      "sha256":  "42473F75E8DDE5987BDF89CE55D8C168091B80A356CAE691DD60247D80720B70"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/react-performance.csv",
+                      "size":  15080,
+                      "sha256":  "3D925802539ABAC5AFEB63AE8AA1960B7229AD271B3A47CAED40AB2D97AD0734"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/styles.csv",
+                      "size":  149478,
+                      "sha256":  "A93A4D9D7025856575D7B7583BDA020BE9043013432C5AF7C58AF9DBDFB206B7"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/typography.csv",
+                      "size":  49997,
+                      "sha256":  "321FC446E89024488EBAE96DDA93EFC4D2307BD8BDDB240857AD51364F6782C8"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/ui-reasoning.csv",
+                      "size":  77360,
+                      "sha256":  "F0774DD741CECDAD5EEC842034BD6D5E9EA50E9F220A1910069748DAA0BB8E9A"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/ux-guidelines.csv",
+                      "size":  27516,
+                      "sha256":  "FF81EC613F70BA9FC3FCCE52DBE4AE35D44B2079DBE6DC066D2D6E38C28FACD5"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/stacks/angular.csv",
+                      "size":  19863,
+                      "sha256":  "704BE83F2BAD30C7E6DE01AFB113FFA01E0C458762F48B7102F31BA2367B5553"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/stacks/astro.csv",
+                      "size":  14591,
+                      "sha256":  "2C2F55FADAAFC05E04CC321C8194A1A28B656E6757FE2BA316F41B16428299C6"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/stacks/avalonia.csv",
+                      "size":  27327,
+                      "sha256":  "442FCA14675A020683473E7E49F08ABB27B9DF0765C80EFE54AEF61F1A4AC258"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/stacks/flutter.csv",
+                      "size":  14192,
+                      "sha256":  "64DBA0AC17349F28BCE517A0F5F48C54D9ED2E487EC0C0258303463B382F41A0"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/stacks/html-tailwind.csv",
+                      "size":  16551,
+                      "sha256":  "D05A581D20AF57B8CA0104A6D31D90A07C437D500662A96C3029FC2F9A4678EE"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/stacks/javafx.csv",
+                      "size":  33577,
+                      "sha256":  "2E819B8D5ABDD23AD4DAE0991650FDB57AF497AABD68B37463AA9C442944C869"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/stacks/jetpack-compose.csv",
+                      "size":  12295,
+                      "sha256":  "699DE218B286948EAEC7D15767B6E1350EE299167E49BF476D82E3FF58724E0A"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/stacks/laravel.csv",
+                      "size":  20163,
+                      "sha256":  "854EA4DAA5FC61292D22235AD33B49BA3FE22423C3DE8D3CB03758FFED3B59F9"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/stacks/nextjs.csv",
+                      "size":  18687,
+                      "sha256":  "ECD2C27B2EA0127D203AE726060EFCDD7335B5E83F96B99E4F3BEFBBFEEBD5A4"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/stacks/nuxt-ui.csv",
+                      "size":  24106,
+                      "sha256":  "C36EE8470926B4A0748D241363C71664C9969C2EDBC62F7F72DE0DB73880FAC6"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/stacks/nuxtjs.csv",
+                      "size":  23014,
+                      "sha256":  "3D9B54ED2D151BD9C86E9E5609B8A6F88A00C4C52FA601A30AF96C49B2C4D176"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/stacks/react-native.csv",
+                      "size":  14049,
+                      "sha256":  "BA31DD9C0C04DA6BC02A74448BF121F9C0728AE5BA3B4D47B487778B0A1135B5"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/stacks/react.csv",
+                      "size":  19036,
+                      "sha256":  "2D2B9C198E875106A30F7EE68341A9EE0033CAD60A7E130CF23152783E08AEDA"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/stacks/shadcn.csv",
+                      "size":  23184,
+                      "sha256":  "E56CFDE5B74907836AC3582A4779D5B7F3D206A702AB81B8669A1B668C3EEB51"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/stacks/svelte.csv",
+                      "size":  15078,
+                      "sha256":  "F6E379BA802941BA26B01D4FFBE3CD39120F2587659A1D93851C707F66BC13DB"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/stacks/swiftui.csv",
+                      "size":  15323,
+                      "sha256":  "BDD9231FF3AD658F4E7C063E1EB49DF2FD09AC8D90631A86DF899B39833B9623"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/stacks/threejs.csv",
+                      "size":  46051,
+                      "sha256":  "97542E0BA34915A0FF7578BE20E1619495DF47C95C8C1C39B83E3785E1DE771F"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/stacks/uno.csv",
+                      "size":  30091,
+                      "sha256":  "A0474363E4225B5367214D5675FD3E075F137026F9500F0D04357882EF4F6D48"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/stacks/uwp.csv",
+                      "size":  24692,
+                      "sha256":  "C409F08C1FBBA1F1029F1ACAA554E7B4471CC85517A5751C9F2E62465BADCD5C"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/stacks/vue.csv",
+                      "size":  12813,
+                      "sha256":  "B655F1EBB9DFF2652D15981F31B1784C8A6D4759EFD2815A14F3088257569F95"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/stacks/winui.csv",
+                      "size":  27890,
+                      "sha256":  "E676DC1C13EE6C205C40B0746F1335150A346C7A49A0616D2545BC3D2C930C85"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/data/stacks/wpf.csv",
+                      "size":  24158,
+                      "sha256":  "9781A9950B20333637B30A02E498B7EFCA21B618A3EEB8665836F3AC6E974DA7"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/scripts/core.py",
+                      "size":  41234,
+                      "sha256":  "E544826963EFEFCE3C59B65E18D83D92A5BAF571F05458025BF1FA9021ECED42"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/scripts/design_system.py",
+                      "size":  70937,
+                      "sha256":  "6A94743C3362C9C7E6D1450B94F4014D9EA752E7B4E151F6F0BDB217E0544BF7"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/scripts/reasoning_contract.py",
+                      "size":  5824,
+                      "sha256":  "B8BAC1AF82AA280D3E06F00AABAEAC4337E632996B07FED874E2B6EE6E9C5913"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/scripts/search.py",
+                      "size":  9123,
+                      "sha256":  "8373E2DD2D560D9853EC116140DE0E0D5BEE45A6ABE5E041173C84E1C36A7F87"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/scripts/validate_data.py",
+                      "size":  52064,
+                      "sha256":  "718AD4CBB227436015C9C2BC80FC583D6ED738B01C1A940EF85E350780D99F58"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/scripts/tests/test_catalog_refresh.py",
+                      "size":  19466,
+                      "sha256":  "3E2CA5D12702318F641AE62D0C14F22A3BCC84D84E79B863C0E947D475604ADB"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/scripts/tests/test_core.py",
+                      "size":  16680,
+                      "sha256":  "3527FE2F4B852F69F07C17DDC0D615D9A6E025C924E45A33985579A94A8D2118"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/scripts/tests/test_core_data_quality.py",
+                      "size":  8954,
+                      "sha256":  "3FFC6B4905C9EA26D7AC4527AB154D153584231AEE71B2AE4BD017977FA09CC5"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/scripts/tests/test_data_contracts.py",
+                      "size":  19513,
+                      "sha256":  "0360D6E10080C0BCA214F2B0BBAD582BA50702A542CE21013351ACA54938DF3A"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/scripts/tests/test_design_system_mode.py",
+                      "size":  7690,
+                      "sha256":  "517BA1BA6195C94811126D1162139C51AFF77FC68C3E320C7BB6C1E89E76BC9B"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/scripts/tests/test_native_desktop_stack_freshness.py",
+                      "size":  8170,
+                      "sha256":  "904F90BC6D364763673FA6067D98A4227D535760FA8B6D26ABE22208176997CA"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/scripts/tests/test_relevance_evaluator.py",
+                      "size":  8430,
+                      "sha256":  "2FE56A4D6FE5FFF15FF592274B0EEABA925146CEFEA6C0FA29D8F1B77C9ACA1F"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/scripts/tests/test_style_taxonomy.py",
+                      "size":  7425,
+                      "sha256":  "CD14D0092E8A454D213AA104B53E4E70BA698491FA00FDE9FDEC5CA8A3D70011"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/scripts/tests/test_text_layout_resilience.py",
+                      "size":  5874,
+                      "sha256":  "B51D32EE8A15505B87CB81957FB2D1B385E041E8BEB4463C311D236BFD29EBD4"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/scripts/tests/test_web_stack_freshness.py",
+                      "size":  7699,
+                      "sha256":  "BECC5FA40E7516613D4E9930F226AA483E3796090C17CB16542C93D1927E680D"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/scripts/tests/fixtures/relevance-baseline.json",
+                      "size":  89436,
+                      "sha256":  "38398452985116E74E31BD6BCCCA0F4DECD1BBFE4EEBC1AC99F7A1836BAAF77F"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/scripts/tests/fixtures/relevance-cases.json",
+                      "size":  36734,
+                      "sha256":  "E77D36EEBBF6DDC2860946A02CDB659351DA6C09F2688F1ED30939A418099646"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/scripts/tests/fixtures/relevance-thresholds.json",
+                      "size":  5079,
+                      "sha256":  "9D738E11C6B82FECC8D0946E7B38515518DED5ED3294A7EB19A021C4EDB5B57D"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-api.json",
+                      "size":  1079,
+                      "sha256":  "22D8DC81A7D6827B7E8B64B53E7D184210FB9759E8E294E0D5133C81CC460176"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-catalog.json",
+                      "size":  1772,
+                      "sha256":  "C608AD5C4084EBC50A4BBBFB69EA2456C01FD5519C457E18410FFFD250AE948F"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-existing.csv",
+                      "size":  480,
+                      "sha256":  "4E0761B839DC6B2187A370E82EDDC0AED8A7FF10C09E28DD814BB3656DAC595B"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-metadata.json",
+                      "size":  328,
+                      "sha256":  "30BFFC29AE348416A2DE2F9C6C418E768E4578F136B0F4BAC5D2F70124F2E9BA"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-overrides.json",
+                      "size":  97,
+                      "sha256":  "6243A48A4619986768C4628E2D0C98FF195BEBA71BA9BE5DF8F0C52FC6D90C0B"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/icons-curated.csv",
+                      "size":  495,
+                      "sha256":  "68362C9A700C13B96F000784A0198C1C7E117A7088A01C85744E44233038FE9D"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-core.json",
+                      "size":  571,
+                      "sha256":  "AE4D0BB076240824E1B643C2270D1F8CC0952A69502EC1E622B7DEDD85B930BB"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-package.json",
+                      "size":  370,
+                      "sha256":  "500588C757D6DE03E3D7E69B27A8B8B1F88CCF6BB0333E4C1E9B0D6A4F112475"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-react-exports.json",
+                      "size":  87,
+                      "sha256":  "D79F2EE0AFDBC2F87776733E145DF3538A16A25D7C2FBA0056BB48295DAD0DED"
+                  },
+                  {
+                      "path":  "opencode/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-react-package.json",
+                      "size":  81,
+                      "sha256":  "1C57A1D76BCC0CDD3632D4C18B9C0E79576B4591DF39831C9607E5D0EB4F2CEC"
+                  },
+                  {
+                      "path":  "state/kv.json",
+                      "size":  327,
+                      "sha256":  "D70E6EE8D8EC15BD05556A25766EBA2E5E6EED4213CBF86947F14E5E8DBC5038"
+                  },
+                  {
+                      "path":  "state/model.json",
+                      "size":  940,
+                      "sha256":  "928A588070A8EE268FA0E0E069BBB3700329594BC0E522576ED9BD4123B46B84"
+                  }
+              ]
+}

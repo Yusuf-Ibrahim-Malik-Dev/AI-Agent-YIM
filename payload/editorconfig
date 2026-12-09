@@ -1,0 +1,154 @@
+# EditorConfig — https://editorconfig.org
+# Fallback global di %USERPROFILE%. .editorconfig di root project SELALU menang.
+# Jangan set root=true di sini agar pencarian tetap lanjut ke folder project.
+
+[*]
+charset = utf-8
+end_of_line = crlf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 2
+tab_width = 2
+max_line_length = 120
+
+# ---------------------------------------------------------------------------
+# .NET / C# — base formatting
+# ---------------------------------------------------------------------------
+[*.{cs,csx,vb}]
+indent_size = 4
+tab_width = 4
+max_line_length = 120
+csharp_style_namespace_declarations = file_scoped:suggestion
+csharp_style_var_for_built_in_types = true:suggestion
+csharp_style_var_when_type_is_apparent = true:suggestion
+csharp_style_expression_bodied_methods = when_on_single_line:suggestion
+csharp_prefer_braces = true:warning
+csharp_new_line_before_open_brace = all
+csharp_new_line_before_else = true
+csharp_new_line_before_catch = true
+csharp_new_line_before_finally = true
+csharp_space_after_cast = false
+csharp_space_between_method_call_name_and_opening_parenthesis = false
+dotnet_sort_system_directives_first = true
+dotnet_separate_import_directive_groups = false
+dotnet_style_qualification_for_field = false:suggestion
+dotnet_style_qualification_for_property = false:suggestion
+dotnet_style_qualification_for_method = false:suggestion
+dotnet_style_readonly_field = true:suggestion
+dotnet_style_predefined_type_for_locals_parameters_members = true:suggestion
+
+# ---------------------------------------------------------------------------
+# Compiler (CA) + IDE code-style analyzers
+# ---------------------------------------------------------------------------
+[*.cs]
+dotnet_diagnostic.CA1000.severity = none
+dotnet_diagnostic.CA1031.severity = suggestion
+dotnet_diagnostic.CA1062.severity = warning
+dotnet_diagnostic.CA1303.severity = silent
+dotnet_diagnostic.CA1801.severity = suggestion
+dotnet_diagnostic.CA2000.severity = warning
+dotnet_diagnostic.CA2007.severity = silent
+dotnet_diagnostic.CA2100.severity = warning
+dotnet_diagnostic.CA2201.severity = warning
+dotnet_diagnostic.CA2213.severity = warning
+dotnet_diagnostic.CA2225.severity = suggestion
+dotnet_diagnostic.IDE0005.severity = suggestion
+dotnet_diagnostic.IDE0055.severity = suggestion
+dotnet_diagnostic.IDE0079.severity = suggestion
+dotnet_diagnostic.IDE0084.severity = suggestion
+dotnet_diagnostic.IDE0090.severity = suggestion
+dotnet_diagnostic.IDE0270.severity = suggestion
+
+# ---------------------------------------------------------------------------
+# StyleCop.Analyzers (SA)
+# ---------------------------------------------------------------------------
+dotnet_diagnostic.SA1000.severity = warning
+dotnet_diagnostic.SA1008.severity = warning
+dotnet_diagnostic.SA1028.severity = warning
+dotnet_diagnostic.SA1101.severity = none
+dotnet_diagnostic.SA1106.severity = warning
+dotnet_diagnostic.SA1119.severity = suggestion
+dotnet_diagnostic.SA1128.severity = warning
+dotnet_diagnostic.SA1200.severity = suggestion
+dotnet_diagnostic.SA1201.severity = suggestion
+dotnet_diagnostic.SA1202.severity = suggestion
+dotnet_diagnostic.SA1309.severity = none
+dotnet_diagnostic.SA1310.severity = warning
+dotnet_diagnostic.SA1500.severity = warning
+dotnet_diagnostic.SA1502.severity = warning
+dotnet_diagnostic.SA1516.severity = suggestion
+dotnet_diagnostic.SA0001.severity = none
+dotnet_diagnostic.SA1600.severity = none
+dotnet_diagnostic.SA1633.severity = none
+
+# ---------------------------------------------------------------------------
+# Roslynator (RCS)
+# ---------------------------------------------------------------------------
+dotnet_diagnostic.RCS1001.severity = warning
+dotnet_diagnostic.RCS1018.severity = suggestion
+dotnet_diagnostic.RCS1032.severity = suggestion
+dotnet_diagnostic.RCS1046.severity = suggestion
+dotnet_diagnostic.RCS1058.severity = suggestion
+dotnet_diagnostic.RCS1068.severity = suggestion
+dotnet_diagnostic.RCS1077.severity = suggestion
+dotnet_diagnostic.RCS1090.severity = silent
+dotnet_diagnostic.RCS1123.severity = suggestion
+dotnet_diagnostic.RCS1128.severity = suggestion
+dotnet_diagnostic.RCS1161.severity = suggestion
+dotnet_diagnostic.RCS1170.severity = suggestion
+dotnet_diagnostic.RCS1194.severity = warning
+dotnet_diagnostic.RCS1213.severity = suggestion
+
+# ---------------------------------------------------------------------------
+# SonarAnalyzer (S) — bug, smell, security
+# ---------------------------------------------------------------------------
+dotnet_diagnostic.S108.severity = warning
+dotnet_diagnostic.S1118.severity = warning
+dotnet_diagnostic.S1125.severity = warning
+dotnet_diagnostic.S1172.severity = suggestion
+dotnet_diagnostic.S1481.severity = warning
+dotnet_diagnostic.S1854.severity = warning
+dotnet_diagnostic.S2094.severity = warning
+dotnet_diagnostic.S2115.severity = warning
+dotnet_diagnostic.S2178.severity = warning
+dotnet_diagnostic.S2259.severity = warning
+dotnet_diagnostic.S2326.severity = warning
+dotnet_diagnostic.S2486.severity = warning
+dotnet_diagnostic.S2699.severity = warning
+dotnet_diagnostic.S2955.severity = warning
+dotnet_diagnostic.S3251.severity = warning
+dotnet_diagnostic.S3260.severity = suggestion
+dotnet_diagnostic.S3400.severity = warning
+dotnet_diagnostic.S3459.severity = warning
+dotnet_diagnostic.S3626.severity = warning
+dotnet_diagnostic.S3776.severity = warning
+dotnet_diagnostic.S3881.severity = warning
+dotnet_diagnostic.S3900.severity = warning
+dotnet_diagnostic.S3925.severity = warning
+dotnet_diagnostic.S3962.severity = warning
+dotnet_diagnostic.S3990.severity = none
+
+# ---------------------------------------------------------------------------
+# Web / JS / TS
+# ---------------------------------------------------------------------------
+[*.{js,jsx,mjs,cjs,ts,tsx,mts,cts}]
+indent_size = 2
+max_line_length = 100
+quote_type = single
+
+# ---------------------------------------------------------------------------
+# Data / config / docs
+# ---------------------------------------------------------------------------
+[*.{json,jsonc,json5,yml,yaml,toml}]
+indent_size = 2
+
+[*.md]
+trim_trailing_whitespace = false
+max_line_length = 0
+
+[*.{ps1,psm1}]
+indent_size = 4
+
+[Makefile]
+indent_style = tab

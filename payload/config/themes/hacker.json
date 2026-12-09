@@ -1,0 +1,224 @@
+{
+  "$schema": "https://opencode.ai/theme.json",
+  "base": {
+    "categorical": ["green", "cyan", "accent", "yellow"],
+    "text": {
+      "base": "$hue.green.100",
+      "muted": "$hue.green.200",
+      "faint": "$hue.green.500",
+      "action": {
+        "primary": {
+          "base": "$text.base",
+          "$disabled": "$text.faint",
+          "$focused": "$hue.green.100",
+          "$selected": "$hue.green.400"
+        },
+        "secondary": {
+          "base": "$text.muted",
+          "$hovered": "$text.base",
+          "$focused": "$hue.green.200"
+        },
+        "destructive": {
+          "base": "$hue.red.400",
+          "$disabled": "$text.faint"
+        }
+      },
+      "formfield": {
+        "base": "$text.base",
+        "$hovered": "$hue.green.400",
+        "$focused": "$hue.green.400",
+        "$pressed": "$hue.green.300",
+        "$disabled": "$text.faint",
+        "$selected": "$hue.green.400"
+      },
+      "feedback": {
+        "error": { "base": "$hue.red.400" },
+        "warning": { "base": "$hue.yellow.400" },
+        "success": { "base": "$hue.green.400" },
+        "info": { "base": "$hue.cyan.400" }
+      }
+    },
+    "background": {
+      "base": "$hue.green.900",
+      "raised": {
+        "base": "$hue.green.800",
+        "high": "$hue.green.700",
+        "max": "$hue.green.600"
+      },
+      "action": {
+        "primary": {
+          "base": "transparent",
+          "$hovered": "$hue.green.700",
+          "$focused": "$hue.green.600",
+          "$selected": "transparent"
+        },
+        "secondary": { "base": "transparent" },
+        "destructive": { "base": "$hue.red.400" }
+      },
+      "formfield": { "base": "$background.base" },
+      "feedback": {
+        "error": { "base": "$background.base" },
+        "warning": { "base": "$background.base" },
+        "success": { "base": "$background.base" },
+        "info": { "base": "$background.base" }
+      }
+    },
+    "border": { "base": "$hue.green.700" },
+    "scrollbar": { "base": "$hue.green.600" },
+    "diff": {
+      "text": {
+        "added": "$hue.green.100",
+        "removed": "$hue.red.400",
+        "context": "$hue.green.500",
+        "hunkHeader": "$hue.cyan.400"
+      },
+      "background": {
+        "added": "$hue.green.800",
+        "removed": "#1a1400",
+        "context": "$hue.green.800"
+      },
+      "highlight": {
+        "added": "$hue.green.300",
+        "removed": "$hue.red.300"
+      },
+      "lineNumber": {
+        "text": "$hue.green.600",
+        "background": {
+          "added": "$hue.green.800",
+          "removed": "#1a1400"
+        }
+      }
+    },
+    "syntax": {
+      "comment": "$hue.green.600",
+      "keyword": "$hue.green.100",
+      "function": "$hue.cyan.400",
+      "variable": "$hue.green.200",
+      "string": "$hue.green.300",
+      "number": "$hue.yellow.400",
+      "type": "$hue.green.200",
+      "operator": "$hue.green.400",
+      "punctuation": "$hue.green.300"
+    },
+    "markdown": {
+      "text": "$hue.green.100",
+      "heading": "$hue.green.200",
+      "link": "$hue.cyan.400",
+      "linkText": "$hue.green.400",
+      "code": "$hue.green.300",
+      "blockQuote": "$hue.green.500",
+      "emphasis": "$hue.green.200",
+      "strong": "$hue.green.100",
+      "horizontalRule": "$hue.green.600",
+      "listItem": "$hue.green.300",
+      "listEnumeration": "$hue.green.400",
+      "image": "$hue.cyan.400",
+      "imageText": "$hue.green.400",
+      "codeBlock": "$hue.green.100"
+    },
+    "@dialog": {
+      "background": {
+        "base": "$background.raised.base",
+        "action": {
+          "primary": { "$hovered": "$background.raised.max" },
+          "secondary": { "$hovered": "$background.raised.max" }
+        }
+      }
+    }
+  },
+  "dark": {
+    "hue": {
+      "gray": {
+        "100": "#e0ffe0",
+        "200": "#a8ffa8",
+        "300": "#6bff6b",
+        "400": "#33ff33",
+        "500": "#1fd41f",
+        "600": "#149014",
+        "700": "#0d5e0d",
+        "800": "#073507",
+        "900": "#020a02"
+      },
+      "green": {
+        "100": "#e0ffe0",
+        "200": "#a8ffa8",
+        "300": "#6bff6b",
+        "400": "#33ff33",
+        "500": "#1fd41f",
+        "600": "#149014",
+        "700": "#0d5e0d",
+        "800": "#073507",
+        "900": "#020a02"
+      },
+      "cyan": {
+        "100": "#d4fff4",
+        "200": "#8cffe0",
+        "300": "#4dffc4",
+        "400": "#21ffae",
+        "500": "#16b87e",
+        "600": "#0f7d56",
+        "700": "#0a5339",
+        "800": "#062e20",
+        "900": "#020f0a"
+      },
+      "blue": {
+        "100": "#d4ffe0",
+        "200": "#8cffa8",
+        "300": "#4dff6b",
+        "400": "#21ff33",
+        "500": "#16b81f",
+        "600": "#0f7d14",
+        "700": "#0a530d",
+        "800": "#062e07",
+        "900": "#020f02"
+      },
+      "purple": {
+        "100": "#dfffe8",
+        "200": "#a0ffbc",
+        "300": "#63ff8c",
+        "400": "#33ff66",
+        "500": "#1fb847",
+        "600": "#147d30",
+        "700": "#0d5320",
+        "800": "#072e12",
+        "900": "#020f04"
+      },
+      "red": {
+        "100": "#fff2cc",
+        "200": "#ffd980",
+        "300": "#ffbe33",
+        "400": "#ffaa00",
+        "500": "#b87700",
+        "600": "#7d5200",
+        "700": "#533600",
+        "800": "#2e1e00",
+        "900": "#0f0a00"
+      },
+      "orange": {
+        "100": "#fff4d6",
+        "200": "#ffdc94",
+        "300": "#ffc24d",
+        "400": "#ffb000",
+        "500": "#b87c00",
+        "600": "#7d5500",
+        "700": "#533800",
+        "800": "#2e2000",
+        "900": "#0f0a00"
+      },
+      "yellow": {
+        "100": "#fffbe0",
+        "200": "#fff0a0",
+        "300": "#ffe54d",
+        "400": "#ffd700",
+        "500": "#b89800",
+        "600": "#7d6600",
+        "700": "#534400",
+        "800": "#2e2600",
+        "900": "#0f0c00"
+      },
+      "accent": "$hue.green",
+      "interactive": "$hue.green",
+      "neutral": "$hue.gray"
+    }
+  }
+}

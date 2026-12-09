@@ -1,0 +1,15 @@
+<Project>
+  <!--
+    OpenCode analyzer pack. Injected at build time by the `analyzers` plugin via
+    -p:CustomBeforeMicrosoftCommonProps=<this file>, so target projects are never modified.
+    Disable per project with <OpenCodeAnalyzers>false</OpenCodeAnalyzers>.
+  -->
+  <PropertyGroup>
+    <OpenCodeAnalyzers Condition="'$(OpenCodeAnalyzers)' == ''">true</OpenCodeAnalyzers>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(OpenCodeAnalyzers)' == 'true' and '$(UsingMicrosoftNETSdk)' == 'true'">
+    <PackageReference Include="Roslynator.Analyzers" Version="4.16.1" PrivateAssets="all" />
+    <PackageReference Include="StyleCop.Analyzers" Version="1.3.180" PrivateAssets="all" />
+    <PackageReference Include="SonarAnalyzer.CSharp" Version="9.32.0.97167" PrivateAssets="all" />
+  </ItemGroup>
+</Project>

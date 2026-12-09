@@ -1,0 +1,30 @@
+{
+  "$schema": "https://opencode.ai/v2/cli.json",
+  "theme": {
+    "name": "matrix",
+    "mode": "dark"
+  },
+  "cursor": {
+    "style": "block",
+    "blinking": true
+  },
+  "session": {
+    "sidebar": "auto",
+    "markdown": "source",
+    "scrollbar": false,
+    "tps": true
+  },
+  "debug": {
+    "turn_tokens": "verbose"
+  },
+  "tabs": {
+    "mode": "off"
+  },
+  "animations": true,
+  "mini": {
+    "splash": "show",
+    "work_spinner": "quadrant-orbit",
+    "mono": false,
+    "footer": "show"
+  }
+}
