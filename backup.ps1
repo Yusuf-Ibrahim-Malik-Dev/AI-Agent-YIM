@@ -82,11 +82,13 @@ function Copy-Tree {
 
 function Get-GlobalNpmVersions {
     $fallback = [ordered]@{
-        'opencode-ai'              = '1.19.6'
+        '@opencode/cli'            = '2.4.6'
         '@colbymchenry/codegraph'  = '1.6.4'
         'rea-agents'               = '6.7.0'
         'ui-ux-pro-max-cli'        = '2.15.0'
     }
+    $opencodeNames = @('@opencode/cli', 'opencode-ai')
+    $companions = @('@colbymchenry/codegraph', 'rea-agents', 'ui-ux-pro-max-cli')
     try {
         $oldEap = $ErrorActionPreference
         $ErrorActionPreference = 'Continue'
@@ -95,12 +97,26 @@ function Get-GlobalNpmVersions {
         $ErrorActionPreference = $oldEap
         if ([string]::IsNullOrWhiteSpace($raw)) { throw "npm ls tidak menghasilkan output (exit $exit)." }
         $obj = $raw | ConvertFrom-Json
+        $deps = $obj.dependencies
         $result = [ordered]@{}
-        foreach ($name in $fallback.Keys) {
-            $ver = $null
-            if ($obj.dependencies -and $obj.dependencies.PSObject.Properties.Name -contains $name) {
-                $ver = $obj.dependencies.$name.version
+
+        # OpenCode v2 memakai paket @opencode/cli; v1 memakai opencode-ai.
+        $ocName = $opencodeNames | Where-Object { $deps -and $deps.PSObject.Properties.Name -contains $_ } | Select-Object -First 1
+        if ($ocName) {
+            $ver = $deps.$ocName.version
+            if (-not [string]::IsNullOrWhiteSpace($ver)) { $result[$ocName] = $ver }
+        }
+        if ($result.Count -eq 0) {
+            $cliVersion = ((Get-OpencodeVersion) -replace '^opencode\s+v?', '').Trim()
+            if ([string]::IsNullOrWhiteSpace($cliVersion) -or $cliVersion -eq 'unknown') {
+                $cliVersion = $fallback['@opencode/cli']
             }
+            $result['@opencode/cli'] = $cliVersion
+        }
+
+        foreach ($name in $companions) {
+            $ver = $null
+            if ($deps -and $deps.PSObject.Properties.Name -contains $name) { $ver = $deps.$name.version }
             if ([string]::IsNullOrWhiteSpace($ver)) { $ver = $fallback[$name] }
             $result[$name] = $ver
         }

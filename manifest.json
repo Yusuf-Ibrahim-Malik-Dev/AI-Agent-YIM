@@ -1,12 +1,12 @@
 {
     "schemaVersion":  1,
     "product":  "opencode-portable-backup",
-    "createdAt":  "2026-12-08T20:02:47.8624391-08:00",
+    "createdAt":  "2026-12-08T20:14:29.1317954-08:00",
     "sourceMachine":  "MR-YUSUF-I_M-PC / Admin",
     "sourceHome":  "C:\\Users\\Admin",
     "opencodeVersion":  "opencode v2.4.6",
     "npmGlobal":  {
-                      "opencode-ai":  "1.19.6",
+                      "@opencode/cli":  "2.4.6",
                       "@colbymchenry/codegraph":  "1.6.4",
                       "rea-agents":  "6.7.0",
                       "ui-ux-pro-max-cli":  "2.15.0"

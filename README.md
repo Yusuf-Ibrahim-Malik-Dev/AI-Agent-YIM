@@ -16,13 +16,18 @@ tanpa konfigurasi manual satu per satu.
 | Skill global | `~/.config/opencode/skill/`, `~/.opencode/skills/`, `~/.agents/skills/` |
 | State UI + model favorit/recent | `~/.local/state/opencode/kv.json`, `model.json` |
 | Baseline formatting | `~/.editorconfig` |
-| Paket global npm | `opencode-ai`, `@colbymchenry/codegraph`, `rea-agents`, `ui-ux-pro-max-cli` |
+| Paket global npm | `@opencode/cli` (OpenCode v2), `@colbymchenry/codegraph`, `rea-agents`, `ui-ux-pro-max-cli` |
 
 ## Yang TIDAK disertakan (sengaja)
 
 - `auth.json`, `mcp-auth.json`, token/secret, API key → demi keamanan.
 - Database sesi/riwayat chat (1,5 GB) → kecuali dibuat dengan `-IncludeSessions`.
+- `prompt-history.jsonl` dan `service.json` (riwayat prompt & runtime lokal).
 - Cache, log, snapshot, tool-output → dibuat ulang otomatis.
+
+Versi OpenCode dan paket global dipatok dari `manifest.json` supaya hasil install
+memakai versi yang sama dengan sumber. Riwayat chat dan kredensial tetap perlu
+dipulihkan manual (login ulang / `-IncludeSessions`).
 
 Karena kredensial tidak ikut, setelah install cukup login ulang **bila diperlukan**:
 

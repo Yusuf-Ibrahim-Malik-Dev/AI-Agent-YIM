@@ -116,8 +116,15 @@ if (Test-Path -LiteralPath $ManifestPath) {
 Write-Section "OpenCode Portable Installer"
 Write-Info "Target home : $TargetHome"
 if ($manifest) {
+    $ocLabel = 'unknown'
+    if ($manifest.npmGlobal) {
+        $names = $manifest.npmGlobal.PSObject.Properties.Name
+        foreach ($name in @('@opencode/cli', 'opencode-ai')) {
+            if ($names -contains $name) { $ocLabel = "$name@$($manifest.npmGlobal.$name)"; break }
+        }
+    }
     Write-Info "Sumber      : $($manifest.sourceMachine)  ($($manifest.createdAt))"
-    Write-Info "OpenCode    : $($manifest.npmGlobal.'opencode-ai')"
+    Write-Info "OpenCode    : $ocLabel"
 }
 
 $TargetHome = [System.IO.Path]::GetFullPath($TargetHome)
@@ -170,6 +177,25 @@ if (-not $SkipGlobalNpm) {
     & npm install -g $pkgs
     if ($LASTEXITCODE -ne 0) { Fail "npm install -g gagal (exit $LASTEXITCODE)." }
     Write-Ok "Paket global terpasang"
+
+    $installedRaw = ''
+    if (Get-Command opencode -ErrorAction SilentlyContinue) {
+        $oldEap = $ErrorActionPreference
+        $ErrorActionPreference = 'Continue'
+        try { $installedRaw = (& opencode --version 2>$null | Select-Object -First 1) } catch { $installedRaw = '' }
+        $ErrorActionPreference = $oldEap
+    }
+    if ($installedRaw) {
+        Write-Ok "Versi terpasang: $installedRaw"
+        $expected = ''
+        if ($manifest -and $manifest.opencodeVersion) {
+            $expected = ($manifest.opencodeVersion -replace '^opencode\s+v?', '').Trim()
+        }
+        $actual = ($installedRaw -replace '^opencode\s+v?', '').Trim()
+        if ($expected -and $expected -ne 'unknown' -and $actual -ne $expected) {
+            Write-Warn2 "Versi OpenCode terpasang ($installedRaw) beda dari backup ($($manifest.opencodeVersion)). Jalankan 'opencode upgrade' bila perlu."
+        }
+    }
 } else {
     Write-Warn2 "Lewati install paket global npm (-SkipGlobalNpm)"
 }
